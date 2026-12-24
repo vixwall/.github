@@ -1,13 +1,21 @@
 # VixWall (`vixwall.com`)
 
-**Factory-direct commercial LED video walls & engineering configurator** serving North American and European AV integrators, churches, corporate boardrooms, DOOH billboard operators, and live-event rental companies.
+**Factory-direct commercial LED video walls & engineering configurator** serving North American and European AV integrators, churches, corporate boardrooms, DOOH billboard operators, virtual production stages, and live-event rental companies.
 
 - **Official Website:** [https://vixwall.com](https://vixwall.com)
-- **Free LED Wall Engineering Calculator (No Login):** [https://vixwall.com/calculator](https://vixwall.com/calculator)
+- **Full System Configurator & 5-Yr TCO Calculator (No Login):** [https://vixwall.com/calculator](https://vixwall.com/calculator)
+- **Open-Source Engineering Formulas & Benchmarks (MIT):** [vixwall/led-wall-engineering-formulas](https://github.com/vixwall/led-wall-engineering-formulas)
 - **LED Video Wall Cost & Turnkey Pricing Guide (`$/m²` & `$/sq ft`):** [https://vixwall.com/guides/led-video-wall-cost](https://vixwall.com/guides/led-video-wall-cost)
 - **Church LED Video Wall Turnkey Packages:** [https://vixwall.com/solutions/church-led-video-wall](https://vixwall.com/solutions/church-led-video-wall)
 - **Commercial LED Product Series:** [https://vixwall.com/products](https://vixwall.com/products)
 - **Engineering Desk (24h Formal FOB / DDP Quotes):** `contact@vixwall.com`
+
+## Single-Task Free Engineering Micro-Calculators
+
+- **[LED Wall Power & Amp Calculator (120V / 208V 3-Ph / NEC 125%)](https://vixwall.com/tools/led-wall-power-amp-calculator)** — 1-phase & 3-phase current draw, NEC 210.20(A) continuous breaker sizing, 20A circuit count, BTU/hr HVAC load.
+- **[NovaStar Ethernet Port & Processor Calculator](https://vixwall.com/tools/novastar-port-calculator)** — RJ45 port sizing at 8-bit/10-bit & 60Hz/120Hz, hot-backup redundancy, VX400 / VX600 / VX1000 / VX16s / MX40 Pro matching.
+- **[LED Video Wall Panel Count & Matrix Calculator](https://vixwall.com/tools/led-panel-count-calculator)** — Snaps target ft/m dimensions to 600×337.5, 640×480, 500×500, 500×1000, or 960×960 mm grids + resolution, weight & 3% spares.
+- **[Virtual Production & XR Stage LED Wall Calculator](https://vixwall.com/tools/virtual-production-led-wall-calculator)** — P1.56 / P1.95 / P2.6 at 3840Hz vs 7680Hz scan, camera moiré distance, 208V 3-phase load & EXW/FOB budget.
 
 ## Core Engineering Benchmarks
 
